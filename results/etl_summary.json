@@ -1,0 +1,19 @@
+{
+  "row_counts": {
+    "person": 1171,
+    "death": 171,
+    "observation_period": 1171,
+    "visit_occurrence": 53346,
+    "condition_occurrence": 7744,
+    "procedure_occurrence": 27862,
+    "drug_exposure": 58467,
+    "measurement": 293310,
+    "observation": 14138,
+    "device_exposure": 0
+  },
+  "timings_s": {
+    "01_load.sql": 1.16,
+    "02_mapping.sql": 0.04,
+    "03_cdm.sql": 0.88
+  }
+}

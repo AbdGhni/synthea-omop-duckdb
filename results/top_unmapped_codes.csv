@@ -1,0 +1,16 @@
+src_table,vocabulary_id,code,description,n
+observations,LOINC,QALY,QALY,10121
+observations,LOINC,DALY,DALY,10121
+observations,LOINC,QOLS,QOLS,10121
+immunizations,CVX,140,Influenza  seasonal  injectable  preservative free,9385
+observations,LOINC,33914-3,Glomerular filtration rate/1.73 sq M.predicted,4210
+medications,RxNorm,746030,Atenolol 50 MG / Chlorthalidone 25 MG Oral Tablet,3347
+medications,RxNorm,999967,amLODIPine 5 MG / Hydrochlorothiazide 12.5 MG / Olmesartan medoxomil 20 MG Oral Tablet,2867
+medications,RxNorm,429503,Hydrochlorothiazide 12.5 MG,1598
+immunizations,CVX,113,Td (adult) preservative free,830
+immunizations,CVX,133,Pneumococcal conjugate PCV 13,661
+immunizations,CVX,20,DTaP,572
+immunizations,CVX,10,IPV,481
+immunizations,CVX,114,meningococcal MCV4P,432
+immunizations,CVX,62,HPV  quadrivalent,424
+immunizations,CVX,49,Hib (PRP-OMP),354
