@@ -1,0 +1,7 @@
+data/synthea/
+data/vocab/
+data/tmp/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.pytest_cache/
